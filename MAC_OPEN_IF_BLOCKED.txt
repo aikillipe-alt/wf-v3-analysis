@@ -1,0 +1,26 @@
+MAC FIX IF INSTALLER SAYS MOVE TO TRASH
+
+If macOS says install_mac.command is not compatible, damaged, or should be moved to Trash, do not move it to Trash.
+This is macOS Gatekeeper blocking a downloaded command file.
+
+Use this Terminal method:
+
+1. Open Terminal.
+2. Type this, including the space at the end:
+
+   cd 
+
+3. Drag the extracted WorkflowEnhancerCEP folder into Terminal.
+4. Press Enter.
+5. Copy and paste these two lines:
+
+   xattr -dr com.apple.quarantine .
+   bash install_mac.command
+
+6. Wait for the installer to finish.
+7. Restart After Effects.
+8. Open:
+
+   Window > Extensions > WF V3
+
+Use the Mac package only. Do not use the Windows zip on Mac.

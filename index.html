@@ -1,0 +1,60 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="x-ua-compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WF V3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="bg-grid"></div>
+  <div class="scanline"></div>
+
+  <section class="app">
+    <header class="panel-header topbar">
+      <div class="header-glow"></div>
+      <div class="header-inner">
+        <div class="logo-row brand">
+          <img class="logo-icon brand-logo" src="assets/workflow-logo.png" alt="WF V3">
+          <div class="logo-text brand-copy">
+            <span class="logo-title">WF V3</span>
+            <span class="logo-version">V3.1.5 - Wizardftbl</span>
+          </div>
+          <button class="language-picker-btn language-no-translate" id="uiLanguageSelect" type="button" title="Panel Language" aria-label="Panel Language">
+            <span class="language-picker-flag"></span>
+            <span class="language-picker-name">English</span>
+          </button>
+          <button class="icon-btn menu-btn" id="settingsBtn" title="Button Settings" aria-label="Button Settings">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8a4 4 0 1 1 0 8 4 4 0 0 1 0-8zM12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
+          </button>
+        </div>
+        <div class="live-counter hidden" id="liveCounterBadge" title="Anonymous WF users">
+          <span class="live-counter-dot"></span>
+          <span class="live-counter-text" id="liveCounterText">Live Counter</span>
+        </div>
+      </div>
+    </header>
+
+    <div class="search-row">
+      <input id="searchInput" type="search" autocomplete="off" placeholder="Search">
+      <button class="icon-btn" id="clearSearchBtn" title="Clear" aria-label="Clear">x</button>
+    </div>
+
+    <main id="buttonGrid" class="button-grid panel-main" aria-label="WF V3 commands"></main>
+    <nav id="tabBar" class="tab-bar" aria-label="Workflow tabs"></nav>
+  </section>
+
+  <div id="overlay" class="overlay hidden" aria-hidden="true"></div>
+  <div id="toast" class="toast hidden"></div>
+  <script src="js/CSInterface.js" charset="utf-8"></script>
+  <script src="js/live-counter-config.js" charset="utf-8"></script>
+  <script src="js/update-config.js" charset="utf-8"></script>
+  <script src="js/sfx-library.js" charset="utf-8"></script>
+  <script src="js/app.js" charset="utf-8"></script>
+</body>
+</html>
+
